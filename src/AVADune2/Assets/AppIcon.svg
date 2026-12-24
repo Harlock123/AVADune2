@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVADune2's icon: a tracked harvester crawling over desert dunes under a hazy sun, scooping up glowing
+       orange solarite sand. Original art. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run
+       make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px
+       and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2a5a"/>
+      <stop offset="0.6" stop-color="#c0604a"/>
+      <stop offset="1" stop-color="#f0a860"/>
+    </linearGradient>
+    <linearGradient id="dune" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8b070"/>
+      <stop offset="1" stop-color="#b87838"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff2a0"/>
+      <stop offset="0.5" stop-color="#ff8a1a"/>
+      <stop offset="1" stop-color="#ff5a00" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="256" height="256" fill="url(#sky)"/>
+    <circle cx="186" cy="74" r="30" fill="#ffe6a8" opacity="0.9"/>
+    <!-- a rock plateau on the horizon, then two dunes -->
+    <path d="M0 132 L30 112 H78 L96 132 Z" fill="#5a3a3a"/>
+    <path d="M0 150 C50 120 110 124 160 140 C200 152 230 136 256 128 V256 H0 Z" fill="#d89858"/>
+    <path d="M0 196 C60 168 130 170 256 186 V256 H0 Z" fill="url(#dune)"/>
+    <!-- solarite: a glowing orange field the harvester is working -->
+    <ellipse cx="66" cy="200" rx="58" ry="20" fill="url(#glow)"/>
+    <ellipse cx="66" cy="200" rx="30" ry="8" fill="#ff7a10"/>
+    <!-- the harvester: tracks, a hopper body, a cab and a scoop at the front -->
+    <g stroke="#1e1420" stroke-width="5" stroke-linejoin="round">
+      <rect x="92" y="186" width="120" height="28" rx="14" fill="#3a3040"/>
+      <path d="M100 186 V146 H172 L182 160 H204 V186 Z" fill="#e0c050"/>
+      <path d="M172 146 L182 160 H204 V146 Z" fill="#8ad0e0"/>
+      <path d="M100 172 L74 196 L92 198 L100 186" fill="#a0a0a8"/>
+    </g>
+    <g fill="#1e1420">
+      <circle cx="108" cy="200" r="6"/><circle cx="132" cy="200" r="6"/><circle cx="156" cy="200" r="6"/>
+      <circle cx="180" cy="200" r="6"/><circle cx="198" cy="200" r="6"/>
+    </g>
+    <rect x="110" y="156" width="52" height="8" rx="3" fill="#b08a30"/>
+    <!-- sand pouring into the hopper -->
+    <path d="M108 140 Q118 126 132 132 Q146 124 160 140 Z" fill="#ff8a1a" stroke="#1e1420" stroke-width="4"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#1e1420" stroke-opacity="0.8" stroke-width="5"/>
+</svg>
